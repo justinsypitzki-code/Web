@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bodenrevier Gladbeck – Laminat, Vinyl & Sockelleisten verlegen</title>
+<meta name="description" content="Bodenrevier Gladbeck: Laminat, Klick-Vinyl und Klebevinyl fachgerecht verlegt, Sockelleisten sauber montiert. Festpreis nach Aufmaß – in Gladbeck und Umgebung.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Karla:ital,wght@0,400;0,500;0,700;1,400&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "Bodenrevier",
+  "description": "Verlegung von Laminat, Klick-Vinyl und Klebevinyl sowie Montage von Sockelleisten in Gladbeck und Umgebung.",
+  "areaServed": ["Gladbeck", "Bottrop", "Gelsenkirchen", "Dorsten", "Essen", "Recklinghausen"],
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Gladbeck",
+    "addressRegion": "NRW",
+    "addressCountry": "DE"
+  },
+  "url": "https://bodenrevier.sypitzkiprojektwerk.de"
+}
+</script>
+<style>
+  :root{
+    --kohle:#221f1c;
+    --kohle-soft:#2e2a26;
+    --estrich:#efeae1;
+    --estrich-tief:#e4ddd0;
+    --eiche-hell:#d9b98a;
+    --eiche:#b08653;
+    --eiche-tief:#8a6236;
+    --rost:#c1440e;
+    --text:#2a2723;
+    --text-soft:#5c554b;
+    --radius:4px;
+    --maxw:1120px;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  @media (prefers-reduced-motion: reduce){
+    html{scroll-behavior:auto}
+    *,*::before,*::after{animation:none!important;transition:none!important}
+  }
+  body{
+    font-family:'Karla',sans-serif;
+    background:var(--estrich);
+    color:var(--text);
+    line-height:1.6;
+    font-size:17px;
+  }
+  h1,h2,h3,.wordmark{
+    font-family:'Oswald',sans-serif;
+    text-transform:uppercase;
+    letter-spacing:.02em;
+    line-height:1.1;
+  }
+  a{color:inherit}
+  img{max-width:100%;display:block}
+  .wrap{max-width:var(--maxw);margin:0 auto;padding:0 24px}
+  :focus-visible{outline:3px solid var(--rost);outline-offset:3px}
+
+  /* ---------- Plankenmuster (Signatur) ---------- */
+  .planken{
+    display:flex;flex-wrap:wrap;height:26px;overflow:hidden;
+  }
+  .planken span{height:13px}
+  .planken span:nth-child(6n+1){width:19%;background:var(--eiche-hell)}
+  .planken span:nth-child(6n+2){width:27%;background:var(--eiche)}
+  .planken span:nth-child(6n+3){width:22%;background:var(--eiche-tief)}
+  .planken span:nth-child(6n+4){width:32%;background:var(--eiche)}
+  .planken span:nth-child(6n+5){width:24%;background:var(--eiche-tief)}
+  .planken span:nth-child(6n+6){width:30%;background:var(--eiche-hell)}
+
+  /* ---------- Header ---------- */
+  header{
+    background:var(--kohle);color:var(--estrich);
+    position:sticky;top:0;z-index:50;
+  }
+  .header-inner{
+    display:flex;align-items:center;justify-content:space-between;
+    padding:14px 24px;max-width:var(--maxw);margin:0 auto;
+  }
+  .wordmark{font-size:1.35rem;font-weight:700;text-decoration:none;display:flex;align-items:baseline;gap:.5rem}
+  .wordmark small{
+    font-family:'Karla',sans-serif;text-transform:none;letter-spacing:0;
+    font-size:.78rem;color:var(--eiche-hell);font-weight:400;
+  }
+  nav{display:flex;gap:26px}
+  nav a{
+    text-decoration:none;font-size:.95rem;font-weight:500;
+    color:var(--estrich);opacity:.85;transition:opacity .15s;
+  }
+  nav a:hover{opacity:1;color:var(--eiche-hell)}
+  .nav-cta{
+    background:var(--eiche);color:var(--kohle)!important;opacity:1!important;
+    padding:8px 16px;border-radius:var(--radius);font-weight:700;
+  }
+  .nav-cta:hover{background:var(--eiche-hell)}
+  @media(max-width:720px){
+    nav a:not(.nav-cta){display:none}
+  }
+
+  /* ---------- Hero ---------- */
+  .hero{background:var(--kohle);color:var(--estrich);position:relative;overflow:hidden}
+  .hero .wrap{padding-top:84px;padding-bottom:96px;position:relative;z-index:1}
+  .hero .ort{
+    display:inline-block;font-weight:700;font-size:.85rem;letter-spacing:.14em;
+    text-transform:uppercase;color:var(--eiche-hell);
+    border:1px solid var(--eiche-tief);padding:5px 12px;border-radius:2px;margin-bottom:26px;
+  }
+  .hero h1{
+    font-size:clamp(2.6rem,7vw,4.6rem);font-weight:700;max-width:14ch;
+  }
+  .hero h1 em{font-style:normal;color:var(--eiche-hell)}
+  .hero p{
+    margin-top:22px;max-width:52ch;font-size:1.12rem;color:#cfc8bd;
+  }
+  .hero-actions{margin-top:38px;display:flex;gap:16px;flex-wrap:wrap}
+  .btn{
+    display:inline-block;text-decoration:none;font-weight:700;
+    padding:15px 30px;border-radius:var(--radius);font-size:1.02rem;
+    transition:transform .12s, background .15s;
+  }
+  .btn:hover{transform:translateY(-2px)}
+  .btn-voll{background:var(--eiche);color:var(--kohle)}
+  .btn-voll:hover{background:var(--eiche-hell)}
+  .btn-linie{border:2px solid var(--eiche-tief);color:var(--estrich)}
+  .btn-linie:hover{border-color:var(--eiche-hell);color:var(--eiche-hell)}
+
+  /* ---------- Leistungen ---------- */
+  section{padding:88px 0}
+  .kicker{
+    font-weight:700;font-size:.8rem;letter-spacing:.16em;text-transform:uppercase;
+    color:var(--rost);margin-bottom:12px;
+  }
+  h2{font-size:clamp(1.9rem,4.5vw,2.8rem);margin-bottom:14px}
+  .lead{max-width:60ch;color:var(--text-soft);font-size:1.08rem;margin-bottom:52px}
+
+  .leistungen-grid{
+    display:grid;grid-template-columns:repeat(auto-fit,minmax(245px,1fr));gap:22px;
+  }
+  .planke-card{
+    background:#fff;border-radius:var(--radius);
+    border-top:8px solid var(--eiche);
+    padding:28px 26px 30px;
+    box-shadow:0 1px 3px rgba(34,31,28,.08);
+    transition:transform .15s, box-shadow .15s;
+  }
+  .planke-card:nth-child(2){border-top-color:var(--eiche-hell)}
+  .planke-card:nth-child(3){border-top-color:var(--eiche-tief)}
+  .planke-card:nth-child(4){border-top-color:var(--kohle)}
+  .planke-card:hover{transform:translateY(-4px);box-shadow:0 8px 22px rgba(34,31,28,.14)}
+  .planke-card h3{font-size:1.25rem;margin-bottom:10px}
+  .planke-card p{color:var(--text-soft);font-size:.98rem}
+  .planke-card ul{margin-top:14px;list-style:none}
+  .planke-card li{
+    font-size:.92rem;color:var(--text);padding-left:20px;position:relative;margin-bottom:6px;
+  }
+  .planke-card li::before{
+    content:"";position:absolute;left:0;top:.5em;width:11px;height:5px;background:var(--eiche);
+  }
+
+  /* ---------- Ablauf ---------- */
+  .ablauf{background:var(--estrich-tief)}
+  .schritte{
+    display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:34px;
+    counter-reset:schritt;
+  }
+  .schritt{counter-increment:schritt}
+  .schritt::before{
+    content:counter(schritt,decimal-leading-zero);
+    font-family:'Oswald',sans-serif;font-weight:700;font-size:2.2rem;
+    color:var(--eiche);display:block;margin-bottom:8px;
+  }
+  .schritt h3{font-size:1.1rem;margin-bottom:8px}
+  .schritt p{color:var(--text-soft);font-size:.96rem}
+
+  /* ---------- Versprechen ---------- */
+  .versprechen .wrap{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:start}
+  @media(max-width:820px){.versprechen .wrap{grid-template-columns:1fr}}
+  .versprechen ul{list-style:none;margin-top:6px}
+  .versprechen li{
+    padding:16px 0 16px 34px;border-bottom:1px solid var(--estrich-tief);
+    position:relative;font-size:1.02rem;
+  }
+  .versprechen li::before{
+    content:"";position:absolute;left:0;top:24px;width:16px;height:8px;background:var(--rost);
+  }
+  .versprechen li strong{display:block;font-weight:700}
+  .versprechen li span{color:var(--text-soft);font-size:.95rem}
+
+  /* ---------- Gebiet ---------- */
+  .gebiet{background:var(--kohle);color:var(--estrich);text-align:center}
+  .gebiet h2{color:var(--estrich)}
+  .gebiet .lead{margin:0 auto 40px;color:#cfc8bd}
+  .orte{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
+  .orte span{
+    border:1px solid var(--eiche-tief);color:var(--eiche-hell);
+    padding:9px 20px;border-radius:2px;font-family:'Oswald',sans-serif;
+    text-transform:uppercase;letter-spacing:.06em;font-size:.95rem;
+  }
+  .orte span.haupt{background:var(--eiche);color:var(--kohle);border-color:var(--eiche);font-weight:600}
+
+  /* ---------- Kontakt ---------- */
+  .kontakt-box{
+    background:#fff;border-radius:var(--radius);box-shadow:0 1px 3px rgba(34,31,28,.08);
+    padding:44px 40px;display:grid;grid-template-columns:1.2fr 1fr;gap:48px;
+  }
+  @media(max-width:820px){.kontakt-box{grid-template-columns:1fr;padding:32px 26px}}
+  .kontakt-wege{display:flex;flex-direction:column;gap:20px}
+  .kontakt-weg{
+    border:1px solid var(--estrich-tief);border-radius:var(--radius);padding:18px 20px;
+    text-decoration:none;transition:border-color .15s, transform .12s;display:block;
+  }
+  .kontakt-weg:hover{border-color:var(--eiche);transform:translateY(-2px)}
+  .kontakt-weg small{
+    display:block;text-transform:uppercase;letter-spacing:.12em;font-size:.72rem;
+    font-weight:700;color:var(--rost);margin-bottom:4px;
+  }
+  .kontakt-weg strong{font-family:'Oswald',sans-serif;font-size:1.15rem;letter-spacing:.02em}
+  .kontakt-hinweis{color:var(--text-soft);font-size:.95rem;margin-top:18px}
+
+  /* ---------- Footer ---------- */
+  footer{background:var(--kohle);color:#a89e91;font-size:.9rem}
+  .footer-inner{
+    max-width:var(--maxw);margin:0 auto;padding:34px 24px;
+    display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:center;
+  }
+  footer a{color:var(--estrich);text-decoration:none;margin-left:22px}
+  footer a:hover{color:var(--eiche-hell)}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="header-inner">
+    <a class="wordmark" href="#">Bodenrevier <small>Gladbeck</small></a>
+    <nav aria-label="Hauptnavigation">
+      <a href="#leistungen">Leistungen</a>
+      <a href="#ablauf">Ablauf</a>
+      <a href="#gebiet">Einzugsgebiet</a>
+      <a class="nav-cta" href="#kontakt">Angebot anfragen</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero" id="start">
+  <div class="wrap">
+    <span class="ort">Gladbeck &middot; Ruhrgebiet</span>
+    <h1>Neuer Boden <em>fürs Revier.</em></h1>
+    <p>Wir verlegen Laminat, Klick-Vinyl und Klebevinyl und montieren Sockelleisten – fachgerecht, sauber und zum Festpreis nach Aufmaß. In Gladbeck und rundherum.</p>
+    <div class="hero-actions">
+      <a class="btn btn-voll" href="#kontakt">Kostenloses Angebot anfragen</a>
+      <a class="btn btn-linie" href="#leistungen">Leistungen ansehen</a>
+    </div>
+  </div>
+</section>
+<div class="planken" aria-hidden="true">
+  <span></span><span></span><span></span><span></span><span></span><span></span>
+  <span></span><span></span><span></span><span></span><span></span><span></span>
+</div>
+
+<section id="leistungen">
+  <div class="wrap">
+    <p class="kicker">Unsere Leistungen</p>
+    <h2>Vier Sachen. Richtig gemacht.</h2>
+    <p class="lead">Wir machen nicht alles – aber das, was wir machen, machen wir ordentlich. Boden rein, Leisten dran, fertig zum Einziehen.</p>
+    <div class="leistungen-grid">
+      <div class="planke-card">
+        <h3>Laminat verlegen</h3>
+        <p>Schwimmend verlegt auf passender Trittschalldämmung – für Wohnräume, Flure und Schlafzimmer.</p>
+        <ul>
+          <li>Inkl. Trittschalldämmung</li>
+          <li>Saubere Übergänge &amp; Abschlüsse</li>
+          <li>Türen kürzen auf Wunsch</li>
+        </ul>
+      </div>
+      <div class="planke-card">
+        <h3>Klick-Vinyl verlegen</h3>
+        <p>Robust, leise und wasserunempfindlich – die erste Wahl für Küche, Bad und stark genutzte Räume.</p>
+        <ul>
+          <li>Auch auf bestehenden Belägen möglich</li>
+          <li>Feuchtraumgeeignete Systeme</li>
+          <li>Fußbodenheizung kompatibel</li>
+        </ul>
+      </div>
+      <div class="planke-card">
+        <h3>Klebevinyl verlegen</h3>
+        <p>Vollflächig verklebt für maximale Ruhe und Stabilität – ideal bei Fußbodenheizung und in Gewerberäumen.</p>
+        <ul>
+          <li>Untergrund prüfen &amp; vorbereiten</li>
+          <li>Spachteln bei Bedarf</li>
+          <li>Vollflächige Verklebung</li>
+        </ul>
+      </div>
+      <div class="planke-card">
+        <h3>Sockelleisten montieren</h3>
+        <p>Der saubere Abschluss: Sockelleisten passend zum Boden, auf Gehrung geschnitten und fest montiert.</p>
+        <ul>
+          <li>Geklebt oder geschraubt</li>
+          <li>Ecken auf Gehrung</li>
+          <li>Auch als Einzelauftrag</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="ablauf" id="ablauf">
+  <div class="wrap">
+    <p class="kicker">So läuft's ab</p>
+    <h2>Vom Aufmaß bis zum fertigen Boden</h2>
+    <p class="lead">Kein Rätselraten, keine versteckten Kosten. Vier Schritte, dann steht ihr auf eurem neuen Boden.</p>
+    <div class="schritte">
+      <div class="schritt">
+        <h3>Aufmaß vor Ort</h3>
+        <p>Wir kommen vorbei, messen die Räume aus und schauen uns den Untergrund an. Kostenlos und unverbindlich.</p>
+      </div>
+      <div class="schritt">
+        <h3>Festpreis-Angebot</h3>
+        <p>Ihr bekommt ein klares Angebot mit allen Positionen – Material, Verlegung, Leisten. Der Preis gilt.</p>
+      </div>
+      <div class="schritt">
+        <h3>Verlegung</h3>
+        <p>Wir verlegen zum vereinbarten Termin – sauber, zügig und mit Blick fürs Detail.</p>
+      </div>
+      <div class="schritt">
+        <h3>Abnahme &amp; Übergabe</h3>
+        <p>Gemeinsamer Rundgang, Baustelle besenrein – und ihr könnt direkt einräumen.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="versprechen">
+  <div class="wrap">
+    <div>
+      <p class="kicker">Warum Bodenrevier</p>
+      <h2>Bodenständig. Im Wortsinn.</h2>
+      <p class="lead" style="margin-bottom:0">Wir kommen aus dem Revier und arbeiten so, wie man hier arbeitet: ehrlich, pünktlich, ohne Schnickschnack.</p>
+    </div>
+    <ul>
+      <li><strong>Festpreis nach Aufmaß</strong><span>Was im Angebot steht, gilt – ohne Überraschungen auf der Rechnung.</span></li>
+      <li><strong>Saubere Baustelle</strong><span>Wir schützen eure Möbel, arbeiten ordentlich und übergeben besenrein.</span></li>
+      <li><strong>Termintreue</strong><span>Wenn wir einen Termin zusagen, stehen wir auch auf der Matte.</span></li>
+      <li><strong>Beratung auf Augenhöhe</strong><span>Wir empfehlen den Boden, der zu euch passt – nicht den teuersten.</span></li>
+    </ul>
+  </div>
+</section>
+
+<section class="gebiet" id="gebiet">
+  <div class="wrap">
+    <p class="kicker">Einzugsgebiet</p>
+    <h2>Zuhause in Gladbeck. Unterwegs im Pott.</h2>
+    <p class="lead">Unser Revier: Gladbeck und die Städte drumherum. Auf Anfrage kommen wir auch etwas weiter raus.</p>
+    <div class="orte">
+      <span class="haupt">Gladbeck</span>
+      <span>Bottrop</span>
+      <span>Gelsenkirchen</span>
+      <span>Dorsten</span>
+      <span>Essen</span>
+      <span>Recklinghausen</span>
+      <span>Herten</span>
+      <span>Marl</span>
+    </div>
+  </div>
+</section>
+<div class="planken" aria-hidden="true">
+  <span></span><span></span><span></span><span></span><span></span><span></span>
+  <span></span><span></span><span></span><span></span><span></span><span></span>
+</div>
+
+<section id="kontakt">
+  <div class="wrap">
+    <p class="kicker">Kontakt</p>
+    <h2>Angebot anfragen</h2>
+    <p class="lead">Schreibt uns kurz, um welche Räume es geht – oder ruft direkt an. Wir melden uns zeitnah zurück und vereinbaren einen Aufmaß-Termin.</p>
+    <div class="kontakt-box">
+      <div>
+        <p>Am schnellsten geht's mit diesen Angaben:</p>
+        <ul style="margin:16px 0 0 20px;color:var(--text-soft)">
+          <li>Welcher Boden soll rein? (Laminat, Klick-Vinyl, Klebevinyl)</li>
+          <li>Wie viele Räume / ungefähr wie viele m²?</li>
+          <li>Sockelleisten dazu?</li>
+          <li>Wann soll's losgehen?</li>
+        </ul>
+        <p class="kontakt-hinweis">Aufmaß und Angebot sind kostenlos und unverbindlich.</p>
+      </div>
+      <div class="kontakt-wege">
+        <a class="kontakt-weg" href="tel:+491234567890">
+          <small>Anrufen</small>
+          <strong>0123 / 456 789 0</strong>
+        </a>
+        <a class="kontakt-weg" href="mailto:info@bodenrevier.de?subject=Anfrage%20Bodenverlegung">
+          <small>E-Mail schreiben</small>
+          <strong>info@bodenrevier.de</strong>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-inner">
+    <span>© 2026 Bodenrevier · Gladbeck</span>
+    <span>
+      <a href="impressum.html">Impressum</a>
+      <a href="datenschutz.html">Datenschutz</a>
+    </span>
+  </div>
+</footer>
+
+</body>
+</html>
